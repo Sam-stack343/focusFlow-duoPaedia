@@ -1,0 +1,202 @@
+body{
+  background-color: whitesmoke;
+  color: black;
+
+}
+body.dark-mode{
+  background-color: rgb(41, 41, 41);
+  color: whitesmoke;
+}
+#themes{
+  background-color: black;
+  color: whitesmoke;
+  height: 30px;
+  border-radius: 10px;
+}
+.topMenu{
+  height: 50px;
+  width: 1000px;
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 30px;
+  align-items: center;
+  gap: 50px;
+}
+
+#title{
+  font-size: 25px;
+  color: rgb(123, 123, 238);
+}
+#hamburger-icon{
+  background-color: cornsilk 0px 1.5px 0.5px;
+  border: none;
+  width: 30px;
+  height: 25px;
+  cursor: pointer;
+
+}
+.page{
+  display: grid;
+  grid-template-columns: 100px minmax(300px,auto);
+  gap: 30px;
+
+}
+.main-page{
+  height: 500px;
+  display: grid;
+  grid-template-rows: 125px 125px 125px 125px;
+  gap: 30px;
+  padding-bottom: 30px;
+  box-shadow: cornsilk 0px 1.5px 0.5px;
+
+}
+.side-page{
+  background-color: rgb(238, 236, 236);
+
+}
+.side-page.dark-mode{
+  background-color: rgb(36, 36, 36);
+  color: whitesmoke;
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+.dash-board{
+  background-color: rgb(123, 123, 238);
+  cursor: pointer;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+.dash-board:hover{
+  background-color: rgb(122, 122, 216);
+}
+#workout{
+  margin-bottom: 345px;
+}
+
+.main-page{
+  background-color: cornsilk 0px 1.5px 0.5px;
+  color: black;
+
+}
+.main-page-components{
+  border: solid 2px black;
+
+}
+.main-page-components:hover{
+  font-weight: bold;
+}
+#tasks{
+  border: solid 2px white;
+  border-radius: 20px;
+}
+.done{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+#assign{
+  border: solid 2px white;
+  border-radius: 20px;
+}
+#streaks{
+  
+    border: solid 2px white;
+    border-radius: 20px;
+  
+}
+#prog-bar{
+  border: solid 2px white;
+  border-radius: 20px;
+
+}
+#checkbox-id{
+  height:25px;
+  width: 20px;
+}
+.streakImg{
+  width: 70px;
+  height: 70px;
+  border-radius: 70px;
+}
+.streak-counter{
+  height:max-content;
+  width: fit-content;
+}
+.progress-bar{
+  width: 300px;
+}
+#add-tasks{
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  color: aliceblue;
+  background-color: rgb(122, 122, 216);
+
+}
+#add-tasks:active{
+  background-color: rgb(108, 108, 196);
+}
+#current-date-time{
+ font-size: larger;
+ font-weight: bold;
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.AddButtons{
+    background-color: rgb(122, 122, 216);
+    border: none;
+    border-radius: 3px;
+    color: aliceblue;
+    height: 20px;
+}
+#task-save{
+  background-color: rgb(122, 122, 216);
+  border: none;
+  border-radius: 3px;
+  color: aliceblue;
+  height: 20px;
+  
+}
+#assignmentAddition{
+  height: 30px;
+  width: 130px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#assignmentAddition:hover{
+  background-color: rgb(55, 55, 165);
+}
+#assignmentAddition:active{
+  background-color: rgb(66, 66, 194);
+}
+#stats-head{
+  text-decoration: underline;
+  font-size: 20px;
+}
+#Assignment-mainPage{
+  display: grid;
+  grid-template-rows:40px 1fr 1fr 2fr;
+  gap: 20px;
+  
+  border: rgb(172, 210, 244)  3px;
+}
+.bodyBackgroundSwitch{
+  background-color: rgb(211, 217, 222);
+}
+input{
+  width: 200px;
+}
+#assignAddition{
+  display: none;
+}
+span{
+  margin-right: 10px;
+}
+#Assignment-middle{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-bottom: 0%;
+  padding-bottom: 0%;
+  gap: 10px;
+}
