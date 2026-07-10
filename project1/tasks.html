@@ -1,0 +1,71 @@
+<html>
+
+<head>
+  <title>DuoPaedia</title>
+    <link rel="stylesheet" href="DuoPaedia.css">
+    
+</head>
+<body>
+  
+  <div class="topMenu">
+    <span class="top-components" class="left-side">
+      <button class="top-components" id="hamburger-icon">&#9776; </button><span> Dashbo...  </span>
+      
+    </span>
+<span class="top-components" id="title">
+  <h3>DuoPaedia</h3>
+</span>
+    <span class="right-side">
+      <span><button class="top-components" id="themes">Dark and light mode</button></span>
+      
+    </span>
+    <span class="top-components" class="account-icon">
+      <h5>AccIcon</h5>
+    </span>
+  </div>
+
+<div class="page">
+  <div class="side-page" id="side-page" >
+   
+    <div class="dash-board" id="home">
+      <a href="DuoPeaidia.html" >Home </a>
+    </div>     
+  
+    <div class="dash-board" id="task-dashboard"><a href="tasks.html">Tasks</a> </div>
+
+    <div class="dash-board" id="asgn"><a  href="Assignment.html">Assignment</a></div>
+
+    <div class="dash-board" id="unit"> <a href="UnitProgress.html">Unit Progress</a></div>
+
+    <div class="dash-board" id="coding"><a href="weeklyProject.html">Weekly Project </a></div>
+    <div  class="dash-board" id="workout"><a href="WorkoutTracker.html"></a></div>
+    <div  class="dash-board" id="settings"><a href="Settings.html">Settings</a> </div>
+   </div>
+
+
+   <div class="main-page">
+<form action="db.php">
+
+  <div>
+    <button class="AddButtons" id="addTasks">&#43; Add tasks</button>
+    <span style="margin-left: 50px; " id="current-date-time"></span>
+
+    <div id="adding-Tasks">
+      <p>Task name</p>
+      <input type="text" name="" id="task-name">
+      
+     <button onclick="addTasks()" id="task-save" class="AddButtons">save</button>
+    </div>
+
+    <div id="task-display">
+
+    </div>
+  </div>
+  
+ </div>
+</form>
+    
+
+   <script  src="DuoPaedia.js"></script>
+  </body>
+</html>
